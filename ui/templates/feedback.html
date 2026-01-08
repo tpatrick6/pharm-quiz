@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}Feedback - PharmQuiz{% endblock %}
+
+{% block content %}
+
+  {% if ui.show_progress %}
+    <div class="progress-section">
+      <div class="badge">Question {{ fb.idx + 1 }} of {{ fb.count }}</div>
+      <div class="progress-bar-container">
+        <div class="progress-bar" style="width: {{ (((fb.idx + 1) / fb.count) * 100 if fb.count else 0) | round(1) }}%"></div>
+      </div>
+    </div>
+  {% endif %}
+
+  <div class="card">
+    {% if fb.is_correct %}
+      <div class="result-badge correct">✅ Correct! Great job!</div>
+    {% else %}
+      <div class="result-badge incorrect">❌ Not quite — let’s review</div>
+    {% endif %}
+
+    <div class="question-box">
+      <h2>{{ fb.prompt.replace('**','') }}</h2>
+    </div>
+
+    <div class="answer-label">Your Answer</div>
+    <div class="answer-value {% if not fb.chosen or fb.chosen|length == 0 %}empty{% endif %}">
+      {% if fb.chosen and fb.chosen|length > 0 %}
+        {{ fb.chosen | join(", ") }}
+      {% else %}
+        (no selection)
+      {% endif %}
+    </div>
+
+    <div class="answer-label">Correct Answer</div>
+    <div class="answer-value correct-answer">
+      {{ fb.correct_options | join(", ") }}
+    </div>
+
+    <form method="post" action="/next">
+      <button type="submit">
+        {% if fb.idx + 1 >= fb.count %}
+          View Results 📊
+        {% else %}
+          Next Question →
+        {% endif %}
+      </button>
+    </form>
+  </div>
+
+  {% if ui.encouragement %}
+    {% if fb.is_correct %}
+      <div class="encouragement">🌟 You’re doing amazing — keep it up!</div>
+    {% else %}
+      <div class="encouragement">💪 Every miss is data — you’ve got this.</div>
+    {% endif %}
+  {% endif %}
+
+{% endblock %}

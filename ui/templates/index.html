@@ -1,0 +1,63 @@
+{% extends "base.html" %}
+{% block title %}Start - PharmQuiz{% endblock %}
+
+{% block content %}
+  <div class="header">
+    <div class="logo">💊</div>
+    <h1>PharmQuiz</h1>
+    <p class="subtitle">Pharmacy Tech Exam Prep</p>
+  </div>
+
+  <div class="card">
+    <p class="welcome-text">Ready to ace your exam, Abby? Let's practice! 🎯</p>
+    
+    <form method="post" action="/start">
+      <div class="form-section">
+        <label>
+          Number of questions:
+          <input type="number" name="count" min="5" max="200" value="20">
+        </label>
+      </div>
+
+      <div class="checkbox-group">
+        <label>
+          <input type="checkbox" name="randomize" checked>
+          Randomize questions
+        </label>
+
+        <label>
+          <input type="checkbox" name="feedback" checked>
+          Show instant feedback
+        </label>
+      </div>
+
+      <hr class="divider">
+
+      <div class="checkbox-group">
+        <label>
+          <input type="checkbox" name="fancy" checked>
+          Fancy UI theme
+        </label>
+
+        <label>
+          <input type="checkbox" name="show_progress" checked>
+          Show progress bar
+        </label>
+
+        <label>
+          <input type="checkbox" name="encouragement" checked>
+          Show encouragement messages
+        </label>
+
+        <label>
+          <input type="checkbox" name="animations" checked>
+          Enable animations
+        </label>
+      </div>
+
+      <button type="submit">Start Quiz 🚀</button>
+    </form>
+  </div>
+
+  <div class="encouragement">💪 You've got this! Practice makes perfect!</div>
+{% endblock %}

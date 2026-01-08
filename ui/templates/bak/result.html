@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Results</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; margin: 24px; max-width: 720px; }
+    .card { padding: 16px; border: 1px solid #ddd; border-radius: 12px; }
+    a { display:inline-block; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Results</h1>
+  <div class="card">
+    <p><strong>Score:</strong> {{ correct }}/{{ count }}</p>
+    <p><strong>Percent:</strong> {{ percent }}%</p>
+    <a href="/">Start another</a>
+  </div>
+</body>
+</html>

@@ -1,0 +1,1635 @@
+{
+  "module": "medications",
+  "version": 1,
+  "source": "top_200_drugs.csv",
+  "count": 202,
+  "items": [
+    {
+      "id": "med-lisinopril",
+      "generic": "lisinopril",
+      "brands": [
+        "Prinivil",
+        "Zestril"
+      ],
+      "class": "ACE Inhibitor"
+    },
+    {
+      "id": "med-atorvastatin",
+      "generic": "atorvastatin",
+      "brands": [
+        "Lipitor"
+      ],
+      "class": "Statin"
+    },
+    {
+      "id": "med-levothyroxine",
+      "generic": "levothyroxine",
+      "brands": [
+        "Synthroid"
+      ],
+      "class": "Thyroid Hormone"
+    },
+    {
+      "id": "med-metformin",
+      "generic": "metformin",
+      "brands": [
+        "Glucophage"
+      ],
+      "class": "Biguanide (Antidiabetic)"
+    },
+    {
+      "id": "med-amlodipine",
+      "generic": "amlodipine",
+      "brands": [
+        "Norvasc"
+      ],
+      "class": "Calcium Channel Blocker"
+    },
+    {
+      "id": "med-metoprolol",
+      "generic": "metoprolol",
+      "brands": [
+        "Lopressor",
+        "Toprol-XL"
+      ],
+      "class": "Beta Blocker"
+    },
+    {
+      "id": "med-omeprazole",
+      "generic": "omeprazole",
+      "brands": [
+        "Prilosec"
+      ],
+      "class": "Proton Pump Inhibitor"
+    },
+    {
+      "id": "med-losartan",
+      "generic": "losartan",
+      "brands": [
+        "Cozaar"
+      ],
+      "class": "Angiotensin II Receptor Blocker (ARB)"
+    },
+    {
+      "id": "med-albuterol",
+      "generic": "albuterol",
+      "brands": [
+        "Proventil",
+        "Ventolin"
+      ],
+      "class": "Beta-2 Agonist (Bronchodilator)"
+    },
+    {
+      "id": "med-gabapentin",
+      "generic": "gabapentin",
+      "brands": [
+        "Neurontin"
+      ],
+      "class": "Anticonvulsant"
+    },
+    {
+      "id": "med-hydrochlorothiazide",
+      "generic": "hydrochlorothiazide",
+      "brands": [
+        "Microzide"
+      ],
+      "class": "Thiazide Diuretic"
+    },
+    {
+      "id": "med-sertraline",
+      "generic": "sertraline",
+      "brands": [
+        "Zoloft"
+      ],
+      "class": "SSRI (Antidepressant)"
+    },
+    {
+      "id": "med-furosemide",
+      "generic": "furosemide",
+      "brands": [
+        "Lasix"
+      ],
+      "class": "Loop Diuretic"
+    },
+    {
+      "id": "med-escitalopram",
+      "generic": "escitalopram",
+      "brands": [
+        "Lexapro"
+      ],
+      "class": "SSRI (Antidepressant)"
+    },
+    {
+      "id": "med-montelukast",
+      "generic": "montelukast",
+      "brands": [
+        "Singulair"
+      ],
+      "class": "Leukotriene Receptor Antagonist"
+    },
+    {
+      "id": "med-rosuvastatin",
+      "generic": "rosuvastatin",
+      "brands": [
+        "Crestor"
+      ],
+      "class": "Statin"
+    },
+    {
+      "id": "med-pantoprazole",
+      "generic": "pantoprazole",
+      "brands": [
+        "Protonix"
+      ],
+      "class": "Proton Pump Inhibitor"
+    },
+    {
+      "id": "med-fluticasone",
+      "generic": "fluticasone",
+      "brands": [
+        "Flonase"
+      ],
+      "class": "Corticosteroid (Nasal)"
+    },
+    {
+      "id": "med-tramadol",
+      "generic": "tramadol",
+      "brands": [
+        "Ultram"
+      ],
+      "class": "Opioid Analgesic"
+    },
+    {
+      "id": "med-atenolol",
+      "generic": "atenolol",
+      "brands": [
+        "Tenormin"
+      ],
+      "class": "Beta Blocker"
+    },
+    {
+      "id": "med-clopidogrel",
+      "generic": "clopidogrel",
+      "brands": [
+        "Plavix"
+      ],
+      "class": "Antiplatelet"
+    },
+    {
+      "id": "med-pravastatin",
+      "generic": "pravastatin",
+      "brands": [
+        "Pravachol"
+      ],
+      "class": "Statin"
+    },
+    {
+      "id": "med-simvastatin",
+      "generic": "simvastatin",
+      "brands": [
+        "Zocor"
+      ],
+      "class": "Statin"
+    },
+    {
+      "id": "med-meloxicam",
+      "generic": "meloxicam",
+      "brands": [
+        "Mobic"
+      ],
+      "class": "NSAID"
+    },
+    {
+      "id": "med-citalopram",
+      "generic": "citalopram",
+      "brands": [
+        "Celexa"
+      ],
+      "class": "SSRI (Antidepressant)"
+    },
+    {
+      "id": "med-cyclobenzaprine",
+      "generic": "cyclobenzaprine",
+      "brands": [
+        "Flexeril"
+      ],
+      "class": "Muscle Relaxant"
+    },
+    {
+      "id": "med-carvedilol",
+      "generic": "carvedilol",
+      "brands": [
+        "Coreg"
+      ],
+      "class": "Beta Blocker"
+    },
+    {
+      "id": "med-potassium-chloride",
+      "generic": "potassium chloride",
+      "brands": [
+        "Klor-Con"
+      ],
+      "class": "Electrolyte Supplement"
+    },
+    {
+      "id": "med-fluoxetine",
+      "generic": "fluoxetine",
+      "brands": [
+        "Prozac"
+      ],
+      "class": "SSRI (Antidepressant)"
+    },
+    {
+      "id": "med-ranitidine",
+      "generic": "ranitidine",
+      "brands": [
+        "Zantac"
+      ],
+      "class": "H2 Blocker"
+    },
+    {
+      "id": "med-alprazolam",
+      "generic": "alprazolam",
+      "brands": [
+        "Xanax"
+      ],
+      "class": "Benzodiazepine"
+    },
+    {
+      "id": "med-duloxetine",
+      "generic": "duloxetine",
+      "brands": [
+        "Cymbalta"
+      ],
+      "class": "SNRI (Antidepressant)"
+    },
+    {
+      "id": "med-warfarin",
+      "generic": "warfarin",
+      "brands": [
+        "Coumadin"
+      ],
+      "class": "Anticoagulant"
+    },
+    {
+      "id": "med-amoxicillin",
+      "generic": "amoxicillin",
+      "brands": [
+        "Amoxil"
+      ],
+      "class": "Penicillin Antibiotic"
+    },
+    {
+      "id": "med-clonazepam",
+      "generic": "clonazepam",
+      "brands": [
+        "Klonopin"
+      ],
+      "class": "Benzodiazepine"
+    },
+    {
+      "id": "med-hydrocodone-acetaminophen",
+      "generic": "hydrocodone/acetaminophen",
+      "brands": [
+        "Norco",
+        "Vicodin"
+      ],
+      "class": "Opioid Analgesic Combination"
+    },
+    {
+      "id": "med-lorazepam",
+      "generic": "lorazepam",
+      "brands": [
+        "Ativan"
+      ],
+      "class": "Benzodiazepine"
+    },
+    {
+      "id": "med-trazodone",
+      "generic": "trazodone",
+      "brands": [
+        "Desyrel"
+      ],
+      "class": "Antidepressant (sedative)"
+    },
+    {
+      "id": "med-azithromycin",
+      "generic": "azithromycin",
+      "brands": [
+        "Zithromax"
+      ],
+      "class": "Macrolide Antibiotic"
+    },
+    {
+      "id": "med-bupropion",
+      "generic": "bupropion",
+      "brands": [
+        "Wellbutrin"
+      ],
+      "class": "Atypical Antidepressant"
+    },
+    {
+      "id": "med-prednisone",
+      "generic": "prednisone",
+      "brands": [
+        "Deltasone"
+      ],
+      "class": "Corticosteroid"
+    },
+    {
+      "id": "med-ibuprofen",
+      "generic": "ibuprofen",
+      "brands": [
+        "Motrin",
+        "Advil"
+      ],
+      "class": "NSAID"
+    },
+    {
+      "id": "med-venlafaxine",
+      "generic": "venlafaxine",
+      "brands": [
+        "Effexor"
+      ],
+      "class": "SNRI (Antidepressant)"
+    },
+    {
+      "id": "med-aspirin",
+      "generic": "aspirin",
+      "brands": [
+        "Bayer",
+        "Ecotrin"
+      ],
+      "class": "Antiplatelet/NSAID"
+    },
+    {
+      "id": "med-glipizide",
+      "generic": "glipizide",
+      "brands": [
+        "Glucotrol"
+      ],
+      "class": "Sulfonylurea (Antidiabetic)"
+    },
+    {
+      "id": "med-spironolactone",
+      "generic": "spironolactone",
+      "brands": [
+        "Aldactone"
+      ],
+      "class": "Potassium-Sparing Diuretic"
+    },
+    {
+      "id": "med-famotidine",
+      "generic": "famotidine",
+      "brands": [
+        "Pepcid"
+      ],
+      "class": "H2 Blocker"
+    },
+    {
+      "id": "med-cetirizine",
+      "generic": "cetirizine",
+      "brands": [
+        "Zyrtec"
+      ],
+      "class": "Antihistamine"
+    },
+    {
+      "id": "med-amitriptyline",
+      "generic": "amitriptyline",
+      "brands": [
+        "Elavil"
+      ],
+      "class": "Tricyclic Antidepressant"
+    },
+    {
+      "id": "med-buspirone",
+      "generic": "buspirone",
+      "brands": [
+        "BuSpar"
+      ],
+      "class": "Anxiolytic"
+    },
+    {
+      "id": "med-tamsulosin",
+      "generic": "tamsulosin",
+      "brands": [
+        "Flomax"
+      ],
+      "class": "Alpha Blocker"
+    },
+    {
+      "id": "med-methylprednisolone",
+      "generic": "methylprednisolone",
+      "brands": [
+        "Medrol"
+      ],
+      "class": "Corticosteroid"
+    },
+    {
+      "id": "med-benazepril",
+      "generic": "benazepril",
+      "brands": [
+        "Lotensin"
+      ],
+      "class": "ACE Inhibitor"
+    },
+    {
+      "id": "med-triamterene-hctz",
+      "generic": "triamterene/HCTZ",
+      "brands": [
+        "Dyazide",
+        "Maxzide"
+      ],
+      "class": "Diuretic Combination"
+    },
+    {
+      "id": "med-digoxin",
+      "generic": "digoxin",
+      "brands": [
+        "Lanoxin"
+      ],
+      "class": "Cardiac Glycoside"
+    },
+    {
+      "id": "med-insulin-glargine",
+      "generic": "insulin glargine",
+      "brands": [
+        "Lantus"
+      ],
+      "class": "Long-Acting Insulin"
+    },
+    {
+      "id": "med-doxycycline",
+      "generic": "doxycycline",
+      "brands": [
+        "Vibramycin"
+      ],
+      "class": "Tetracycline Antibiotic"
+    },
+    {
+      "id": "med-fexofenadine",
+      "generic": "fexofenadine",
+      "brands": [
+        "Allegra"
+      ],
+      "class": "Antihistamine"
+    },
+    {
+      "id": "med-diclofenac",
+      "generic": "diclofenac",
+      "brands": [
+        "Voltaren"
+      ],
+      "class": "NSAID"
+    },
+    {
+      "id": "med-naproxen",
+      "generic": "naproxen",
+      "brands": [
+        "Naprosyn",
+        "Aleve"
+      ],
+      "class": "NSAID"
+    },
+    {
+      "id": "med-paroxetine",
+      "generic": "paroxetine",
+      "brands": [
+        "Paxil"
+      ],
+      "class": "SSRI (Antidepressant)"
+    },
+    {
+      "id": "med-oxycodone",
+      "generic": "oxycodone",
+      "brands": [
+        "OxyContin"
+      ],
+      "class": "Opioid Analgesic"
+    },
+    {
+      "id": "med-quetiapine",
+      "generic": "quetiapine",
+      "brands": [
+        "Seroquel"
+      ],
+      "class": "Atypical Antipsychotic"
+    },
+    {
+      "id": "med-potassium",
+      "generic": "potassium",
+      "brands": [
+        "K-Dur"
+      ],
+      "class": "Electrolyte Supplement"
+    },
+    {
+      "id": "med-ergocalciferol",
+      "generic": "ergocalciferol",
+      "brands": [
+        "Drisdol"
+      ],
+      "class": "Vitamin D2"
+    },
+    {
+      "id": "med-cholecalciferol",
+      "generic": "cholecalciferol",
+      "brands": [
+        "Vitamin D3"
+      ],
+      "class": "Vitamin D3"
+    },
+    {
+      "id": "med-mirtazapine",
+      "generic": "mirtazapine",
+      "brands": [
+        "Remeron"
+      ],
+      "class": "Atypical Antidepressant"
+    },
+    {
+      "id": "med-aripiprazole",
+      "generic": "aripiprazole",
+      "brands": [
+        "Abilify"
+      ],
+      "class": "Atypical Antipsychotic"
+    },
+    {
+      "id": "med-memantine",
+      "generic": "memantine",
+      "brands": [
+        "Namenda"
+      ],
+      "class": "NMDA Receptor Antagonist"
+    },
+    {
+      "id": "med-celecoxib",
+      "generic": "celecoxib",
+      "brands": [
+        "Celebrex"
+      ],
+      "class": "COX-2 Inhibitor (NSAID)"
+    },
+    {
+      "id": "med-valsartan",
+      "generic": "valsartan",
+      "brands": [
+        "Diovan"
+      ],
+      "class": "Angiotensin II Receptor Blocker (ARB)"
+    },
+    {
+      "id": "med-allopurinol",
+      "generic": "allopurinol",
+      "brands": [
+        "Zyloprim"
+      ],
+      "class": "Xanthine Oxidase Inhibitor"
+    },
+    {
+      "id": "med-insulin-aspart",
+      "generic": "insulin aspart",
+      "brands": [
+        "NovoLog"
+      ],
+      "class": "Rapid-Acting Insulin"
+    },
+    {
+      "id": "med-isosorbide-mononitrate",
+      "generic": "isosorbide mononitrate",
+      "brands": [
+        "Imdur"
+      ],
+      "class": "Nitrate"
+    },
+    {
+      "id": "med-penicillin-vk",
+      "generic": "penicillin VK",
+      "brands": [
+        "Pen-VK"
+      ],
+      "class": "Penicillin Antibiotic"
+    },
+    {
+      "id": "med-finasteride",
+      "generic": "finasteride",
+      "brands": [
+        "Proscar",
+        "Propecia"
+      ],
+      "class": "5-Alpha Reductase Inhibitor"
+    },
+    {
+      "id": "med-ondansetron",
+      "generic": "ondansetron",
+      "brands": [
+        "Zofran"
+      ],
+      "class": "Antiemetic (5-HT3 Antagonist)"
+    },
+    {
+      "id": "med-latanoprost",
+      "generic": "latanoprost",
+      "brands": [
+        "Xalatan"
+      ],
+      "class": "Prostaglandin Analog (Glaucoma)"
+    },
+    {
+      "id": "med-fenofibrate",
+      "generic": "fenofibrate",
+      "brands": [
+        "Tricor"
+      ],
+      "class": "Fibrate"
+    },
+    {
+      "id": "med-valacyclovir",
+      "generic": "valacyclovir",
+      "brands": [
+        "Valtrex"
+      ],
+      "class": "Antiviral"
+    },
+    {
+      "id": "med-promethazine",
+      "generic": "promethazine",
+      "brands": [
+        "Phenergan"
+      ],
+      "class": "Antihistamine/Antiemetic"
+    },
+    {
+      "id": "med-nifedipine",
+      "generic": "nifedipine",
+      "brands": [
+        "Procardia"
+      ],
+      "class": "Calcium Channel Blocker"
+    },
+    {
+      "id": "med-ezetimibe",
+      "generic": "ezetimibe",
+      "brands": [
+        "Zetia"
+      ],
+      "class": "Cholesterol Absorption Inhibitor"
+    },
+    {
+      "id": "med-methylphenidate",
+      "generic": "methylphenidate",
+      "brands": [
+        "Ritalin",
+        "Concerta"
+      ],
+      "class": "CNS Stimulant"
+    },
+    {
+      "id": "med-diltiazem",
+      "generic": "diltiazem",
+      "brands": [
+        "Cardizem"
+      ],
+      "class": "Calcium Channel Blocker"
+    },
+    {
+      "id": "med-sulfamethoxazole-trimethoprim",
+      "generic": "sulfamethoxazole/trimethoprim",
+      "brands": [
+        "Bactrim"
+      ],
+      "class": "Sulfonamide Antibiotic"
+    },
+    {
+      "id": "med-ferrous-sulfate",
+      "generic": "ferrous sulfate",
+      "brands": [
+        "Feosol"
+      ],
+      "class": "Iron Supplement"
+    },
+    {
+      "id": "med-clonidine",
+      "generic": "clonidine",
+      "brands": [
+        "Catapres"
+      ],
+      "class": "Alpha-2 Agonist"
+    },
+    {
+      "id": "med-albuterol-ipratropium",
+      "generic": "albuterol/ipratropium",
+      "brands": [
+        "Combivent"
+      ],
+      "class": "Bronchodilator Combination"
+    },
+    {
+      "id": "med-acetaminophen",
+      "generic": "acetaminophen",
+      "brands": [
+        "Tylenol"
+      ],
+      "class": "Analgesic/Antipyretic"
+    },
+    {
+      "id": "med-levofloxacin",
+      "generic": "levofloxacin",
+      "brands": [
+        "Levaquin"
+      ],
+      "class": "Fluoroquinolone Antibiotic"
+    },
+    {
+      "id": "med-ciprofloxacin",
+      "generic": "ciprofloxacin",
+      "brands": [
+        "Cipro"
+      ],
+      "class": "Fluoroquinolone Antibiotic"
+    },
+    {
+      "id": "med-terazosin",
+      "generic": "terazosin",
+      "brands": [
+        "Hytrin"
+      ],
+      "class": "Alpha Blocker"
+    },
+    {
+      "id": "med-lamotrigine",
+      "generic": "lamotrigine",
+      "brands": [
+        "Lamictal"
+      ],
+      "class": "Anticonvulsant"
+    },
+    {
+      "id": "med-levetiracetam",
+      "generic": "levetiracetam",
+      "brands": [
+        "Keppra"
+      ],
+      "class": "Anticonvulsant"
+    },
+    {
+      "id": "med-donepezil",
+      "generic": "donepezil",
+      "brands": [
+        "Aricept"
+      ],
+      "class": "Cholinesterase Inhibitor"
+    },
+    {
+      "id": "med-vitamin-b12",
+      "generic": "vitamin B12",
+      "brands": [
+        "Cyanocobalamin"
+      ],
+      "class": "Vitamin Supplement"
+    },
+    {
+      "id": "med-folic-acid",
+      "generic": "folic acid",
+      "brands": [
+        "Folate"
+      ],
+      "class": "Vitamin Supplement"
+    },
+    {
+      "id": "med-rivaroxaban",
+      "generic": "rivaroxaban",
+      "brands": [
+        "Xarelto"
+      ],
+      "class": "Anticoagulant (Factor Xa Inhibitor)"
+    },
+    {
+      "id": "med-apixaban",
+      "generic": "apixaban",
+      "brands": [
+        "Eliquis"
+      ],
+      "class": "Anticoagulant (Factor Xa Inhibitor)"
+    },
+    {
+      "id": "med-methotrexate",
+      "generic": "methotrexate",
+      "brands": [
+        "Rheumatrex"
+      ],
+      "class": "Antimetabolite/Immunosuppressant"
+    },
+    {
+      "id": "med-pregabalin",
+      "generic": "pregabalin",
+      "brands": [
+        "Lyrica"
+      ],
+      "class": "Anticonvulsant"
+    },
+    {
+      "id": "med-metronidazole",
+      "generic": "metronidazole",
+      "brands": [
+        "Flagyl"
+      ],
+      "class": "Antibiotic (Nitroimidazole)"
+    },
+    {
+      "id": "med-topiramate",
+      "generic": "topiramate",
+      "brands": [
+        "Topamax"
+      ],
+      "class": "Anticonvulsant"
+    },
+    {
+      "id": "med-triamcinolone",
+      "generic": "triamcinolone",
+      "brands": [
+        "Kenalog"
+      ],
+      "class": "Corticosteroid"
+    },
+    {
+      "id": "med-budesonide-formoterol",
+      "generic": "budesonide/formoterol",
+      "brands": [
+        "Symbicort"
+      ],
+      "class": "Corticosteroid/LABA Combination"
+    },
+    {
+      "id": "med-fluticasone-salmeterol",
+      "generic": "fluticasone/salmeterol",
+      "brands": [
+        "Advair"
+      ],
+      "class": "Corticosteroid/LABA Combination"
+    },
+    {
+      "id": "med-cephalexin",
+      "generic": "cephalexin",
+      "brands": [
+        "Keflex"
+      ],
+      "class": "Cephalosporin Antibiotic"
+    },
+    {
+      "id": "med-sildenafil",
+      "generic": "sildenafil",
+      "brands": [
+        "Viagra"
+      ],
+      "class": "PDE5 Inhibitor"
+    },
+    {
+      "id": "med-tadalafil",
+      "generic": "tadalafil",
+      "brands": [
+        "Cialis"
+      ],
+      "class": "PDE5 Inhibitor"
+    },
+    {
+      "id": "med-ramipril",
+      "generic": "ramipril",
+      "brands": [
+        "Altace"
+      ],
+      "class": "ACE Inhibitor"
+    },
+    {
+      "id": "med-enalapril",
+      "generic": "enalapril",
+      "brands": [
+        "Vasotec"
+      ],
+      "class": "ACE Inhibitor"
+    },
+    {
+      "id": "med-hydroxyzine",
+      "generic": "hydroxyzine",
+      "brands": [
+        "Vistaril",
+        "Atarax"
+      ],
+      "class": "Antihistamine"
+    },
+    {
+      "id": "med-dicyclomine",
+      "generic": "dicyclomine",
+      "brands": [
+        "Bentyl"
+      ],
+      "class": "Anticholinergic/Antispasmodic"
+    },
+    {
+      "id": "med-baclofen",
+      "generic": "baclofen",
+      "brands": [
+        "Lioresal"
+      ],
+      "class": "Muscle Relaxant"
+    },
+    {
+      "id": "med-nortriptyline",
+      "generic": "nortriptyline",
+      "brands": [
+        "Pamelor"
+      ],
+      "class": "Tricyclic Antidepressant"
+    },
+    {
+      "id": "med-olanzapine",
+      "generic": "olanzapine",
+      "brands": [
+        "Zyprexa"
+      ],
+      "class": "Atypical Antipsychotic"
+    },
+    {
+      "id": "med-risperidone",
+      "generic": "risperidone",
+      "brands": [
+        "Risperdal"
+      ],
+      "class": "Atypical Antipsychotic"
+    },
+    {
+      "id": "med-pioglitazone",
+      "generic": "pioglitazone",
+      "brands": [
+        "Actos"
+      ],
+      "class": "Thiazolidinedione (Antidiabetic)"
+    },
+    {
+      "id": "med-glyburide",
+      "generic": "glyburide",
+      "brands": [
+        "DiaBeta"
+      ],
+      "class": "Sulfonylurea (Antidiabetic)"
+    },
+    {
+      "id": "med-sitagliptin",
+      "generic": "sitagliptin",
+      "brands": [
+        "Januvia"
+      ],
+      "class": "DPP-4 Inhibitor (Antidiabetic)"
+    },
+    {
+      "id": "med-tiotropium",
+      "generic": "tiotropium",
+      "brands": [
+        "Spiriva"
+      ],
+      "class": "Anticholinergic (Bronchodilator)"
+    },
+    {
+      "id": "med-timolol",
+      "generic": "timolol",
+      "brands": [
+        "Timoptic"
+      ],
+      "class": "Beta Blocker (Glaucoma)"
+    },
+    {
+      "id": "med-travoprost",
+      "generic": "travoprost",
+      "brands": [
+        "Travatan"
+      ],
+      "class": "Prostaglandin Analog (Glaucoma)"
+    },
+    {
+      "id": "med-bimatoprost",
+      "generic": "bimatoprost",
+      "brands": [
+        "Lumigan"
+      ],
+      "class": "Prostaglandin Analog (Glaucoma)"
+    },
+    {
+      "id": "med-ketoconazole",
+      "generic": "ketoconazole",
+      "brands": [
+        "Nizoral"
+      ],
+      "class": "Antifungal"
+    },
+    {
+      "id": "med-fluconazole",
+      "generic": "fluconazole",
+      "brands": [
+        "Diflucan"
+      ],
+      "class": "Antifungal"
+    },
+    {
+      "id": "med-terbinafine",
+      "generic": "terbinafine",
+      "brands": [
+        "Lamisil"
+      ],
+      "class": "Antifungal"
+    },
+    {
+      "id": "med-clotrimazole",
+      "generic": "clotrimazole",
+      "brands": [
+        "Lotrimin"
+      ],
+      "class": "Antifungal"
+    },
+    {
+      "id": "med-mupirocin",
+      "generic": "mupirocin",
+      "brands": [
+        "Bactroban"
+      ],
+      "class": "Topical Antibiotic"
+    },
+    {
+      "id": "med-hydrocortisone",
+      "generic": "hydrocortisone",
+      "brands": [
+        "Cortef"
+      ],
+      "class": "Corticosteroid"
+    },
+    {
+      "id": "med-dexamethasone",
+      "generic": "dexamethasone",
+      "brands": [
+        "Decadron"
+      ],
+      "class": "Corticosteroid"
+    },
+    {
+      "id": "med-morphine",
+      "generic": "morphine",
+      "brands": [
+        "MS Contin"
+      ],
+      "class": "Opioid Analgesic"
+    },
+    {
+      "id": "med-fentanyl",
+      "generic": "fentanyl",
+      "brands": [
+        "Duragesic"
+      ],
+      "class": "Opioid Analgesic"
+    },
+    {
+      "id": "med-codeine",
+      "generic": "codeine",
+      "brands": [
+        "Various"
+      ],
+      "class": "Opioid Analgesic"
+    },
+    {
+      "id": "med-oxycodone-acetaminophen",
+      "generic": "oxycodone/acetaminophen",
+      "brands": [
+        "Percocet"
+      ],
+      "class": "Opioid Analgesic Combination"
+    },
+    {
+      "id": "med-hydromorphone",
+      "generic": "hydromorphone",
+      "brands": [
+        "Dilaudid"
+      ],
+      "class": "Opioid Analgesic"
+    },
+    {
+      "id": "med-amoxicillin-clavulanate",
+      "generic": "amoxicillin/clavulanate",
+      "brands": [
+        "Augmentin"
+      ],
+      "class": "Penicillin Antibiotic Combination"
+    },
+    {
+      "id": "med-nitrofurantoin",
+      "generic": "nitrofurantoin",
+      "brands": [
+        "Macrobid"
+      ],
+      "class": "Antibiotic (Urinary)"
+    },
+    {
+      "id": "med-acyclovir",
+      "generic": "acyclovir",
+      "brands": [
+        "Zovirax"
+      ],
+      "class": "Antiviral"
+    },
+    {
+      "id": "med-oseltamivir",
+      "generic": "oseltamivir",
+      "brands": [
+        "Tamiflu"
+      ],
+      "class": "Antiviral (Influenza)"
+    },
+    {
+      "id": "med-lithium",
+      "generic": "lithium",
+      "brands": [
+        "Lithobid"
+      ],
+      "class": "Mood Stabilizer"
+    },
+    {
+      "id": "med-divalproex",
+      "generic": "divalproex",
+      "brands": [
+        "Depakote"
+      ],
+      "class": "Anticonvulsant/Mood Stabilizer"
+    },
+    {
+      "id": "med-carbamazepine",
+      "generic": "carbamazepine",
+      "brands": [
+        "Tegretol"
+      ],
+      "class": "Anticonvulsant"
+    },
+    {
+      "id": "med-phenytoin",
+      "generic": "phenytoin",
+      "brands": [
+        "Dilantin"
+      ],
+      "class": "Anticonvulsant"
+    },
+    {
+      "id": "med-zolpidem",
+      "generic": "zolpidem",
+      "brands": [
+        "Ambien"
+      ],
+      "class": "Sedative-Hypnotic"
+    },
+    {
+      "id": "med-eszopiclone",
+      "generic": "eszopiclone",
+      "brands": [
+        "Lunesta"
+      ],
+      "class": "Sedative-Hypnotic"
+    },
+    {
+      "id": "med-temazepam",
+      "generic": "temazepam",
+      "brands": [
+        "Restoril"
+      ],
+      "class": "Benzodiazepine (Sedative)"
+    },
+    {
+      "id": "med-diphenhydramine",
+      "generic": "diphenhydramine",
+      "brands": [
+        "Benadryl"
+      ],
+      "class": "Antihistamine"
+    },
+    {
+      "id": "med-meclizine",
+      "generic": "meclizine",
+      "brands": [
+        "Antivert"
+      ],
+      "class": "Antihistamine (Antiemetic)"
+    },
+    {
+      "id": "med-scopolamine",
+      "generic": "scopolamine",
+      "brands": [
+        "Transderm Scop"
+      ],
+      "class": "Anticholinergic (Antiemetic)"
+    },
+    {
+      "id": "med-polyethylene-glycol",
+      "generic": "polyethylene glycol",
+      "brands": [
+        "MiraLAX"
+      ],
+      "class": "Osmotic Laxative"
+    },
+    {
+      "id": "med-docusate",
+      "generic": "docusate",
+      "brands": [
+        "Colace"
+      ],
+      "class": "Stool Softener"
+    },
+    {
+      "id": "med-senna",
+      "generic": "senna",
+      "brands": [
+        "Senokot"
+      ],
+      "class": "Stimulant Laxative"
+    },
+    {
+      "id": "med-bisacodyl",
+      "generic": "bisacodyl",
+      "brands": [
+        "Dulcolax"
+      ],
+      "class": "Stimulant Laxative"
+    },
+    {
+      "id": "med-loperamide",
+      "generic": "loperamide",
+      "brands": [
+        "Imodium"
+      ],
+      "class": "Antidiarrheal"
+    },
+    {
+      "id": "med-psyllium",
+      "generic": "psyllium",
+      "brands": [
+        "Metamucil"
+      ],
+      "class": "Bulk-Forming Laxative"
+    },
+    {
+      "id": "med-calcium-carbonate",
+      "generic": "calcium carbonate",
+      "brands": [
+        "Tums"
+      ],
+      "class": "Antacid/Calcium Supplement"
+    },
+    {
+      "id": "med-magnesium-hydroxide",
+      "generic": "magnesium hydroxide",
+      "brands": [
+        "Milk of Magnesia"
+      ],
+      "class": "Antacid/Laxative"
+    },
+    {
+      "id": "med-aluminum-hydroxide",
+      "generic": "aluminum hydroxide",
+      "brands": [
+        "Amphojel"
+      ],
+      "class": "Antacid"
+    },
+    {
+      "id": "med-sucralfate",
+      "generic": "sucralfate",
+      "brands": [
+        "Carafate"
+      ],
+      "class": "Mucosal Protectant"
+    },
+    {
+      "id": "med-misoprostol",
+      "generic": "misoprostol",
+      "brands": [
+        "Cytotec"
+      ],
+      "class": "Prostaglandin Analog (GI Protection)"
+    },
+    {
+      "id": "med-lactulose",
+      "generic": "lactulose",
+      "brands": [
+        "Enulose"
+      ],
+      "class": "Osmotic Laxative"
+    },
+    {
+      "id": "med-mesalamine",
+      "generic": "mesalamine",
+      "brands": [
+        "Asacol"
+      ],
+      "class": "Anti-Inflammatory (GI)"
+    },
+    {
+      "id": "med-infliximab",
+      "generic": "infliximab",
+      "brands": [
+        "Remicade"
+      ],
+      "class": "Monoclonal Antibody (Anti-TNF)"
+    },
+    {
+      "id": "med-adalimumab",
+      "generic": "adalimumab",
+      "brands": [
+        "Humira"
+      ],
+      "class": "Monoclonal Antibody (Anti-TNF)"
+    },
+    {
+      "id": "med-etanercept",
+      "generic": "etanercept",
+      "brands": [
+        "Enbrel"
+      ],
+      "class": "TNF Inhibitor"
+    },
+    {
+      "id": "med-alendronate",
+      "generic": "alendronate",
+      "brands": [
+        "Fosamax"
+      ],
+      "class": "Bisphosphonate"
+    },
+    {
+      "id": "med-risedronate",
+      "generic": "risedronate",
+      "brands": [
+        "Actonel"
+      ],
+      "class": "Bisphosphonate"
+    },
+    {
+      "id": "med-calcitonin",
+      "generic": "calcitonin",
+      "brands": [
+        "Miacalcin"
+      ],
+      "class": "Hormone (Bone)"
+    },
+    {
+      "id": "med-raloxifene",
+      "generic": "raloxifene",
+      "brands": [
+        "Evista"
+      ],
+      "class": "Selective Estrogen Receptor Modulator"
+    },
+    {
+      "id": "med-tamoxifen",
+      "generic": "tamoxifen",
+      "brands": [
+        "Nolvadex"
+      ],
+      "class": "Selective Estrogen Receptor Modulator"
+    },
+    {
+      "id": "med-estradiol",
+      "generic": "estradiol",
+      "brands": [
+        "Estrace"
+      ],
+      "class": "Estrogen"
+    },
+    {
+      "id": "med-conjugated-estrogens",
+      "generic": "conjugated estrogens",
+      "brands": [
+        "Premarin"
+      ],
+      "class": "Estrogen"
+    },
+    {
+      "id": "med-levonorgestrel",
+      "generic": "levonorgestrel",
+      "brands": [
+        "Plan B"
+      ],
+      "class": "Progestin (Emergency Contraception)"
+    },
+    {
+      "id": "med-norethindrone",
+      "generic": "norethindrone",
+      "brands": [
+        "Aygestin"
+      ],
+      "class": "Progestin"
+    },
+    {
+      "id": "med-medroxyprogesterone",
+      "generic": "medroxyprogesterone",
+      "brands": [
+        "Provera"
+      ],
+      "class": "Progestin"
+    },
+    {
+      "id": "med-ethinyl-estradiol-norethindrone",
+      "generic": "ethinyl estradiol/norethindrone",
+      "brands": [
+        "Ortho-Novum"
+      ],
+      "class": "Oral Contraceptive"
+    },
+    {
+      "id": "med-ethinyl-estradiol-drospirenone",
+      "generic": "ethinyl estradiol/drospirenone",
+      "brands": [
+        "Yaz"
+      ],
+      "class": "Oral Contraceptive"
+    },
+    {
+      "id": "med-isotretinoin",
+      "generic": "isotretinoin",
+      "brands": [
+        "Accutane"
+      ],
+      "class": "Retinoid (Acne)"
+    },
+    {
+      "id": "med-tretinoin",
+      "generic": "tretinoin",
+      "brands": [
+        "Retin-A"
+      ],
+      "class": "Retinoid (Acne/Anti-Aging)"
+    },
+    {
+      "id": "med-benzoyl-peroxide",
+      "generic": "benzoyl peroxide",
+      "brands": [
+        "Various"
+      ],
+      "class": "Topical Acne Treatment"
+    },
+    {
+      "id": "med-clindamycin",
+      "generic": "clindamycin",
+      "brands": [
+        "Cleocin"
+      ],
+      "class": "Antibiotic (also topical for acne)"
+    },
+    {
+      "id": "med-erythromycin",
+      "generic": "erythromycin",
+      "brands": [
+        "Ery-Tab"
+      ],
+      "class": "Macrolide Antibiotic"
+    },
+    {
+      "id": "med-clarithromycin",
+      "generic": "clarithromycin",
+      "brands": [
+        "Biaxin"
+      ],
+      "class": "Macrolide Antibiotic"
+    },
+    {
+      "id": "med-gentamicin",
+      "generic": "gentamicin",
+      "brands": [
+        "Garamycin"
+      ],
+      "class": "Aminoglycoside Antibiotic"
+    },
+    {
+      "id": "med-tobramycin",
+      "generic": "tobramycin",
+      "brands": [
+        "Tobrex"
+      ],
+      "class": "Aminoglycoside Antibiotic"
+    },
+    {
+      "id": "med-vancomycin",
+      "generic": "vancomycin",
+      "brands": [
+        "Vancocin"
+      ],
+      "class": "Glycopeptide Antibiotic"
+    },
+    {
+      "id": "med-linezolid",
+      "generic": "linezolid",
+      "brands": [
+        "Zyvox"
+      ],
+      "class": "Oxazolidinone Antibiotic"
+    },
+    {
+      "id": "med-moxifloxacin",
+      "generic": "moxifloxacin",
+      "brands": [
+        "Avelox"
+      ],
+      "class": "Fluoroquinolone Antibiotic"
+    },
+    {
+      "id": "med-amikacin",
+      "generic": "amikacin",
+      "brands": [
+        "Amikin"
+      ],
+      "class": "Aminoglycoside Antibiotic"
+    },
+    {
+      "id": "med-piperacillin-tazobactam",
+      "generic": "piperacillin/tazobactam",
+      "brands": [
+        "Zosyn"
+      ],
+      "class": "Penicillin Antibiotic Combination"
+    },
+    {
+      "id": "med-ceftriaxone",
+      "generic": "ceftriaxone",
+      "brands": [
+        "Rocephin"
+      ],
+      "class": "Cephalosporin Antibiotic"
+    },
+    {
+      "id": "med-cefdinir",
+      "generic": "cefdinir",
+      "brands": [
+        "Omnicef"
+      ],
+      "class": "Cephalosporin Antibiotic"
+    },
+    {
+      "id": "med-cefuroxime",
+      "generic": "cefuroxime",
+      "brands": [
+        "Ceftin"
+      ],
+      "class": "Cephalosporin Antibiotic"
+    },
+    {
+      "id": "med-cefazolin",
+      "generic": "cefazolin",
+      "brands": [
+        "Ancef"
+      ],
+      "class": "Cephalosporin Antibiotic"
+    },
+    {
+      "id": "med-epinephrine",
+      "generic": "epinephrine",
+      "brands": [
+        "EpiPen"
+      ],
+      "class": "Sympathomimetic (Emergency)"
+    },
+    {
+      "id": "med-naloxone",
+      "generic": "naloxone",
+      "brands": [
+        "Narcan"
+      ],
+      "class": "Opioid Antagonist"
+    },
+    {
+      "id": "med-flumazenil",
+      "generic": "flumazenil",
+      "brands": [
+        "Romazicon"
+      ],
+      "class": "Benzodiazepine Antagonist"
+    },
+    {
+      "id": "med-atropine",
+      "generic": "atropine",
+      "brands": [
+        "Various"
+      ],
+      "class": "Anticholinergic"
+    },
+    {
+      "id": "med-neostigmine",
+      "generic": "neostigmine",
+      "brands": [
+        "Prostigmin"
+      ],
+      "class": "Cholinergic"
+    },
+    {
+      "id": "med-pyridostigmine",
+      "generic": "pyridostigmine",
+      "brands": [
+        "Mestinon"
+      ],
+      "class": "Cholinesterase Inhibitor"
+    }
+  ]
+}

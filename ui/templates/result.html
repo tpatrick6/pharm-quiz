@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Results - PharmQuiz{% endblock %}
+
+{% block content %}
+  <div class="header">
+    <div class="logo">
+      {% if percent >= 90 %}🏆
+      {% elif percent >= 75 %}🌟
+      {% elif percent >= 60 %}👍
+      {% else %}📚{% endif %}
+    </div>
+    <h1>Quiz Complete!</h1>
+    <p class="subtitle">Great work, Abby! Here are your results:</p>
+  </div>
+
+  <div class="card">
+    <div class="score-display">
+      <div class="score-number">{{ percent }}%</div>
+      <div class="score-fraction">{{ correct }} out of {{ count }} questions</div>
+      
+      {% if percent >= 90 %}
+        <span class="performance-badge excellent">Outstanding! 🎉</span>
+      {% elif percent >= 75 %}
+        <span class="performance-badge good">Great Job! 💫</span>
+      {% elif percent >= 60 %}
+        <span class="performance-badge fair">Good Progress! 👏</span>
+      {% else %}
+        <span class="performance-badge needs-practice">Keep Practicing! 💪</span>
+      {% endif %}
+    </div>
+
+    {% if ui.encouragement %}
+      <div class="encouragement" style="margin-bottom: 20px;">
+        {% if percent >= 90 %}
+          🎯 Amazing work! You're absolutely crushing it! Keep up this fantastic performance!
+        {% elif percent >= 75 %}
+          ⭐ You're doing really well! A bit more practice and you'll be at the top!
+        {% elif percent >= 60 %}
+          📈 You're on the right track! Review the questions you missed and keep going!
+        {% else %}
+          🌱 Every expert was once a beginner. Review and try again – you've got this!
+        {% endif %}
+      </div>
+    {% endif %}
+
+    <div style="display:grid; gap:10px;">
+      <form method="get" action="/history">
+        <button type="submit">View History 📋</button>
+      </form>
+
+      <form method="get" action="/">
+        <button type="submit">Practice Again 🚀</button>
+      </form>
+    </div>
+  </div>
+{% endblock %}

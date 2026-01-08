@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Quiz</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 24px;
+      max-width: 720px;
+    }
+    .card {
+      padding: 16px;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+    }
+    .muted {
+      color: #666;
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+    }
+    .opt {
+      padding: 10px;
+      border: 1px solid #eee;
+      border-radius: 10px;
+      margin: 10px 0;
+    }
+    button {
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      background: #111;
+      color: #fff;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <p class="muted">Question {{ idx + 1 }} of {{ count }}</p>
+
+  <div class="card">
+    <!-- Strip markdown ** here -->
+    <h2 style="margin-top:0;">
+      {{ q.prompt.replace('**', '') }}
+    </h2>
+
+    <form method="post" action="/answer">
+      {% if q.selection_mode == "multiple" %}
+        {% for opt in q.options %}
+          <div class="opt">
+            <label>
+              <input type="checkbox" name="choice" value="{{ opt }}">
+              {{ opt }}
+            </label>
+          </div>
+        {% endfor %}
+      {% else %}
+        {% for opt in q.options %}
+          <div class="opt">
+            <label>
+              <input type="radio" name="choice" value="{{ opt }}" required>
+              {{ opt }}
+            </label>
+          </div>
+        {% endfor %}
+      {% endif %}
+
+      <button type="submit">Submit</button>
+    </form>
+  </div>
+
+</body>
+</html>

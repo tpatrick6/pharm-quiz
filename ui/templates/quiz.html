@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Quiz - PharmQuiz{% endblock %}
+
+{% block content %}
+
+  {% if ui.show_progress %}
+    <div class="progress-section">
+      <div class="badge">Question {{ idx + 1 }} of {{ count }}</div>
+      <div class="progress-bar-container">
+        <div class="progress-bar" style="width: {{ (((idx + 1) / count) * 100 if count else 0) | round(1) }}%"></div>
+      </div>
+    </div>
+  {% endif %}
+
+  <div class="card">
+    <h2>{{ q.prompt.replace('**','') }}</h2>
+
+    {% if q.selection_mode == "multiple" %}
+      <div class="multi-select-hint">
+        ℹ️ Multiple answers may be correct - select all that apply
+      </div>
+    {% endif %}
+
+    <form method="post" action="/answer">
+      {% if q.selection_mode == "multiple" %}
+        {% for opt in q.options %}
+          <div class="opt">
+            <label>
+              <input type="checkbox" name="choice" value="{{ opt }}">
+              {{ opt }}
+            </label>
+          </div>
+        {% endfor %}
+      {% else %}
+        {% for opt in q.options %}
+          <div class="opt">
+            <label>
+              <input type="radio" name="choice" value="{{ opt }}" required>
+              {{ opt }}
+            </label>
+          </div>
+        {% endfor %}
+      {% endif %}
+
+      <button type="submit">Submit Answer ✓</button>
+    </form>
+  </div>
+
+{% endblock %}

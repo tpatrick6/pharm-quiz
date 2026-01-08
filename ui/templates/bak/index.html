@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Start - PharmQuiz{% endblock %}
+
+{% block content %}
+  <h1>PharmQuiz</h1>
+
+  <div class="card">
+    <form method="post" action="/start">
+      <label>
+        Number of questions:
+        <input type="number" name="count" min="5" max="200" value="20">
+      </label>
+
+      <label>
+        <input type="checkbox" name="randomize" checked>
+        Randomize questions
+      </label>
+
+      <label>
+        <input type="checkbox" name="feedback" checked>
+        Show instant feedback
+      </label>
+
+      <hr style="margin:18px 0; border:none; border-top:1px solid #eee;">
+
+      <label>
+        <input type="checkbox" name="fancy" checked>
+        Fancy UI theme
+      </label>
+
+      <label>
+        <input type="checkbox" name="show_progress" checked>
+        Show progress bar
+      </label>
+
+      <label>
+        <input type="checkbox" name="encouragement" checked>
+        Show encouragement messages
+      </label>
+
+      <label>
+        <input type="checkbox" name="animations" checked>
+        Enable animations
+      </label>
+
+      <button type="submit">Start Quiz</button>
+    </form>
+  </div>
+{% endblock %}

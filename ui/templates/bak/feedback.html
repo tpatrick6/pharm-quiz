@@ -1,0 +1,81 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Feedback</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      margin: 24px;
+      max-width: 720px;
+    }
+    .card {
+      padding: 16px;
+      border: 1px solid #ddd;
+      border-radius: 12px;
+    }
+    .ok {
+      color: #0a7a2f;
+      font-weight: 700;
+    }
+    .bad {
+      color: #b00020;
+      font-weight: 700;
+    }
+    .muted {
+      color: #666;
+      font-size: 0.95rem;
+    }
+    button {
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid #333;
+      background: #111;
+      color: #fff;
+      font-size: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <p class="muted">Question {{ fb.idx + 1 }} of {{ fb.count }}</p>
+
+  <div class="card">
+    <h2 style="margin-top:0;">
+      {{ fb.prompt.replace('**','') }}
+    </h2>
+
+    {% if fb.is_correct %}
+      <p class="ok">✅ Correct</p>
+    {% else %}
+      <p class="bad">❌ Incorrect</p>
+    {% endif %}
+
+    <p>
+      <strong>Your answer:</strong>
+      {% if fb.chosen and fb.chosen|length > 0 %}
+        {{ fb.chosen | join(", ") }}
+      {% else %}
+        (no selection)
+      {% endif %}
+    </p>
+
+    <p>
+      <strong>Correct answer:</strong>
+      {{ fb.correct_options | join(", ") }}
+    </p>
+
+    <form method="post" action="/next">
+      <button type="submit">
+        {% if fb.idx + 1 >= fb.count %}
+          View Results
+        {% else %}
+          Next
+        {% endif %}
+      </button>
+    </form>
+  </div>
+
+</body>
+</html>
